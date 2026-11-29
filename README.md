@@ -19,7 +19,8 @@ Disciplina *Dezvoltare colaborativă și tehnologii cloud* (DCTC), Universitatea
 
 **Tema nr. 8: Numere prime**
 
-Întrebarea studiului: `<o singură propoziție, cu semnul întrebării la final>`
+Întrebarea studiului: Care algoritm de verificare a numerelor prime este cel mai rapid?
+
 
 Sursa datelor: vedeți [`data/README.md`](data/README.md).
 
