@@ -9,7 +9,7 @@
 
 Link-ul de vizualizare al proiectului Overleaf (îl completează responsabilul raportului, la laboratorul 4):
 
-- Vizualizare (toată echipa și titularul): `<link de vizualizare>`
+- Vizualizare (toată echipa și titularul): https://www.overleaf.com/project/6b0c9afeb91e3360cf10927f/share#59018b7121f14e4227c95fb273deafe5b9f28436e4372c24
 
 Link-ul de editare nu se pune aici: depozitul este public, iar oricine are cont Overleaf și link-ul de editare ar putea modifica raportul. Perechea de raport lucrează din invitația primită pe e-mail.
 
