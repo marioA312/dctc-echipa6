@@ -1,6 +1,6 @@
-# Proiect DCTC: `<numele echipei>`
+# Proiect DCTC: Echipa 6
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<utilizator>/<depozit>/blob/main/notebooks/analiza.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/marioA312/dctc-echipa6/blob/main/notebooks/analiza.ipynb)
 [![Verificări depozit](../../actions/workflows/repo-check.yml/badge.svg)](../../actions/workflows/repo-check.yml)
 [![Notebook reproductibil](../../actions/workflows/notebook-check.yml/badge.svg)](../../actions/workflows/notebook-check.yml)
 
@@ -10,14 +10,14 @@ Disciplina *Dezvoltare colaborativă și tehnologii cloud* (DCTC), Universitatea
 
 | Nume și prenume | Utilizator GitHub | Program | Rol inițial (s3-s6) | Rol 2 (s6-s10) | Rol 3 (s10-s14) |
 | --- | --- | --- | --- | --- | --- |
-| `<Nume Prenume>` | `<utilizator>` | MI / INF | coordonator | | |
+| Aciobăniță Bogdan Mario | marioA312 | MI | coordonator | responsabil raport | responsabil date și notebook |
 | `<Nume Prenume>` | `<utilizator>` | MI / INF | responsabil depozit | | |
 | `<Nume Prenume>` | `<utilizator>` | MI / INF | responsabil raport | | |
 | `<Nume Prenume>` | `<utilizator>` | MI / INF | responsabil date și notebook | | |
 
 ## Tema
 
-**Tema nr. `<n>`: `<titlul temei>`**
+**Tema nr. 8: Numere prime**
 
 Întrebarea studiului: `<o singură propoziție, cu semnul întrebării la final>`
 
@@ -45,7 +45,7 @@ Sunt în [`CONTRIBUTING.md`](CONTRIBUTING.md): ramuri `feature/utilizator-scop`,
 
 ## Declarație privind utilizarea instrumentelor AI
 
-`Am folosit <instrument> pentru <scop> la <fișier sau secțiune>; am verificat rezultatul prin <metodă>.` sau `Nu am folosit instrumente AI.`
+Am folosit Claude pentru a structura pașii de lucru în Git.
 
 ## Licență
 
