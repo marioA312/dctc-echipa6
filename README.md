@@ -19,7 +19,8 @@ Disciplina *Dezvoltare colaborativă și tehnologii cloud* (DCTC), Universitatea
 
 **Tema nr. 8: Numere prime**
 
-Întrebarea studiului: `<o singură propoziție, cu semnul întrebării la final>`
+Întrebarea studiului: Cum se compară ca timp de execuție sita lui Eratostene și testul Miller-Rabin?
+
 
 Sursa datelor: vedeți [`data/README.md`](data/README.md).
 
