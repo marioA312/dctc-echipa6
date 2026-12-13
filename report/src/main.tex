@@ -1,0 +1,112 @@
+% Raportul de proiect DCTC: scheletul echipei (Overleaf, compilator pdfLaTeX).
+% Ce completați: textele din parantezele drepte roșii, \decompletat{...}; la final nu mai rămâne niciunul.
+% Nu redenumiți main.tex, refs.bib și folderul figures/; numele fișierelor: litere mici, fără spații și diacritice.
+
+\documentclass[11pt,a4paper]{article}
+
+% Pachetele (explicate în cursul 4, capitolul 5)
+\usepackage[T1]{fontenc}         % diacriticele ă, â, î, ș, ț și despărțirea în silabe
+\usepackage[romanian]{babel}     % „Figura”, „Tabela”, „Bibliografie”, regulile limbii române
+\usepackage{lmodern}             % fontul Latin Modern, clar și pe ecran
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}             % formule: equation, align
+\usepackage{graphicx}            % figuri: \includegraphics
+\usepackage{booktabs}            % tabele: \toprule, \midrule, \bottomrule
+\usepackage{xcolor}
+\usepackage[numbers]{natbib}   % citări numerotate; adresele web și DOI-urile în bibliografie
+\usepackage[hidelinks]{hyperref} % link-uri; se încarcă ultimul
+
+% Marcajul câmpurilor de completat (îl ștergeți pe măsură ce completați)
+\newcommand{\decompletat}[1]{\textcolor{red}{[#1]}}
+
+\title{Analiza comparativă a timpului de execuție pentru sita lui Eratostene și testul Miller-Rabin}
+\author{Mario Bogdan Aciobăniță\\[4pt]
+  \small Echipa 6, \emph{Dezvoltare colaborativă și tehnologii cloud}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\decompletat{Trei--cinci propoziții: întrebarea studiului, datele folosite, metoda, rezultatul principal.
+Rezumatul se scrie la final.}
+\end{abstract}
+
+\section{Introducere}
+\label{sec:introducere}
+
+Numerele prime reprezintă elementele fundamentale ale teoriei numerelor și stau la baza protocoalelor moderne de criptografie și securitate informatică, unde generarea și verificarea rapidă a primalității pentru numere întregi de dimensiuni mari sunt esențiale~\cite{cormen2009}. În funcție de dimensiunea numerelor analizate și de cerințele de precizie, literatura de specialitate propune atât metode deterministe clasice, precum sita lui Eratostene, cât și algoritmi probabilistici rapizi, precum testul Miller-Rabin~\cite{miller1976, rabin1980}. Alegerea algoritmului potrivit implică un compromis direct între timpul de execuție, consumul de memorie și certitudinea rezultatului obținut.
+
+În acest context, întrebarea studiului este: \emph{Cum se compară ca timp de execuție sita lui Eratostene și testul Miller-Rabin?}
+
+Pentru realizarea experimentelor, setul de date este generat sintetic prin intermediul unui script în limbajul Python. Concret, se generează șiruri de numere întregi pozitive distribuite pe mai multe praguri de magnitudine (de la valori mici până la numere cu un număr ridicat de cifre), folosind generatorul de numere pseudo-aleatoare bazat pe algoritmul Mersenne Twister din modulul standard \texttt{random} al limbajului Python~\cite{python_random_2026}. Această metodă asigură reproductibilitatea datelor de test prin fixarea unei valori inițiale (\emph{seed}) și permite evaluarea obiectivă a performanței fiecărui algoritm pe aceleași instanțe de intrare.
+
+În continuare, raportul este structurat astfel: Secțiunea~\ref{sec:date} detaliază metodologia de generare a datelor și metricile de măsurare a timpului de execuție, Secțiunea~\ref{sec:rezultate} prezintă rezultatele experimentale obținute, iar Secțiunea~\ref{sec:concluzii} sintetizează concluziile studiului.
+
+\section{Date și metodă}
+\label{sec:date}
+
+Datele provin din \decompletat{sursa}.
+\decompletat{Ce conține setul de date (perioada, unitatea, coloanele folosite), cum a fost descărcat
+și cum a fost curățat.}
+
+Indicatorul principal este \decompletat{numele indicatorului}, calculat cu relația
+\begin{equation}
+  r_t = \frac{x_t - x_{t-1}}{x_{t-1}} \cdot 100,
+  \label{eq:indicator}
+\end{equation}
+unde $x_t$ este \decompletat{semnificația lui $x_t$}, iar $r_t$ este \decompletat{semnificația lui $r_t$}.
+\decompletat{Înlocuiți relația~\eqref{eq:indicator} cu formula specifică temei echipei.}
+
+\section{Rezultate}
+\label{sec:rezultate}
+
+Tabela~\ref{tab:rezumat} rezumă \decompletat{ce rezumă}, iar Figura~\ref{fig:principala} arată
+\decompletat{ce arată}.
+
+\begin{table}[htbp]
+  \centering
+  \caption{\decompletat{Titlul tabelei} (valori ilustrative).}
+  \label{tab:rezumat}
+  \begin{tabular}{lrr}
+    \toprule
+    \decompletat{Categoria} & \decompletat{Indicatorul 1} & \decompletat{Indicatorul 2} \\
+    \midrule
+    A & 12,4 & 3,1 \\
+    B & 10,8 & 2,7 \\
+    C & 9,5  & 2,2 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/figura-exemplu.png}
+  \caption{\decompletat{Titlul figurei: ce, unde, când; sursa datelor}.}
+  \label{fig:principala}
+\end{figure}
+
+\decompletat{Interpretarea rezultatelor: ce se vede în tabelă și în figură, cu valori concrete.}
+
+\section{Concluzii}
+\label{sec:concluzii}
+
+\decompletat{Răspunsul la întrebarea studiului, limitele analizei, ce s-ar putea face mai departe.}
+
+% Bibliografia: intrările din refs.bib (exportate din Zotero, cursul 5), citate în text cu \cite{...}.
+% Stilul unsrtnat le numerotează în ordinea primei citări și afișează URL-urile și DOI-urile.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\section*{Declarație privind utilizarea instrumentelor AI}
+
+Am folosit Claude pentru structurarea pașilor de lucru în Git și un asistent AI pentru verificarea formulării și a formatării LaTeX în secțiunea Introducere și în fișierul bibliografic; am verificat rezultatul prin compilarea documentului în Overleaf și controlul surselor citate.
+
+\section*{Contribuția fiecărui membru}
+
+\begin{itemize}
+  \item Bogdan Mario Bogdan Aciobăniță: configurarea depozitului, redactarea Introducerii, constituirea bibliografiei și gestionarea raportului în Overleaf.
+\end{itemize}
+
+\end{document}
