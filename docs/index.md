@@ -25,7 +25,7 @@ Figura prezintă evoluția funcției de numărare a numerelor prime π(x) până
 
 - [Raportul (PDF)](https://github.com/marioA312/dctc-echipa6/blob/main/report/raport.pdf)
 - [Notebook-ul reproductibil](https://github.com/marioA312/dctc-echipa6/blob/main/notebooks/analiza.ipynb)
-- [Depozitul GitHub]((https://github.com/marioA312/dctc-echipa6)](https://github.com/marioA312/dctc-echipa6/blob/main/docs/index.md))
+- [Depozitul GitHub](https://github.com/marioA312/dctc-echipa6)
 
 ## Contribuții
 
