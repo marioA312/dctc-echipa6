@@ -37,7 +37,7 @@ Sursa datelor: vedeți [`data/README.md`](data/README.md).
 | T3 depozitul cu pull request-uri revizuite | acest depozit, [`docs/plan.md`](docs/plan.md) | s8 |
 | T4 raportul (schelet, Introducere, bibliografie) | [`report/raport.pdf`](report/raport.pdf), [`report/refs.bib`](report/refs.bib), Overleaf: https://www.overleaf.com/project/6b0c9afeb91e3360cf10927f/share#59018b7121f14e4227c95fb273deafe5b9f28436e4372c24 | s10 |
 | T5 notebook-ul reproductibil | [`notebooks/analiza.ipynb`](notebooks/analiza.ipynb) | s12 |
-| T6 pagina proiectului | `<https://utilizator.github.io/depozit/>` | s12 |
+| T6 pagina proiectului | `https://marioa312.github.io/dctc-echipa6/` | s12 |
 | Versiunea finală | eticheta `v1.0` și release-ul ei, în *Releases* | s13 |
 
 ## Reguli de lucru
