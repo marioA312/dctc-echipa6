@@ -13,7 +13,7 @@ Cum se compară ca timp de execuție și precizie sita lui Eratostene și testul
 
 ## Datele
 
-Datele au fost generate sintetic în Python (anul 2026) pentru intervalul numerelor naturale x ∈ [10, 50000] folosind un generator pseudo-aleator reproductibil, măsurând atât numărul real de prime π(x), cât și aproximările analitice x/ln(x) și Li(x). Setul de date generat este disponibil direct în depozitul proiectului la [data/date-generate.csv](https://github.com).
+Datele au fost generate sintetic în Python (anul 2026) pentru intervalul numerelor naturale x ∈ [10, 50000] folosind un generator pseudo-aleator reproductibil, măsurând atât numărul real de prime π(x), cât și aproximările analitice x/ln(x) și Li(x). Setul de date generat este disponibil direct în depozitul proiectului la [data/date-generate.csv]([https://github.com](https://github.com/marioA312/dctc-echipa6/blob/main/data/date-generate.csv)).
 
 ## Rezultatul principal
 
@@ -23,9 +23,9 @@ Figura prezintă evoluția funcției de numărare a numerelor prime π(x) până
 
 ## Materiale
 
-- [Raportul (PDF)](https://github.com)
-- [Notebook-ul reproductibil](https://google.com)
-- [Depozitul GitHub](https://github.com)
+- [Raportul (PDF)]([https://github.com](https://github.com/marioA312/dctc-echipa6/blob/main/report/raport.pdf))
+- [Notebook-ul reproductibil]([https://google.com](https://colab.research.google.com/github/marioA312/dctc-echipa6/blob/main/notebooks/analiza.ipynb))
+- [Depozitul GitHub]([https://github.com](https://github.com/marioA312/dctc-echipa6))
 
 ## Contribuții
 
