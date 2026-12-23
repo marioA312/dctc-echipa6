@@ -5,7 +5,7 @@ title: "Analiza comparativă a timpului de execuție pentru sita lui Eratostene 
 
 # Analiza comparativă a timpului de execuție pentru sita lui Eratostene și testul Miller-Rabin
 
-**Echipa 6**: Mario Bogdan Aciobăniță | Costinaș Andrei| Zetea Gabriel Cătălin| Nikita Ciuban · Matematică informatică și Informatică, anul I · UTCN CUNBM
+**Echipa 6**: Mario Bogdan Aciobăniță | Costinaș Andrei| Zetea Gabriel Cătălin| Nikita Ciuban| · Matematică informatică și Informatică, anul I · UTCN CUNBM
 
 ## Întrebarea studiului
 
